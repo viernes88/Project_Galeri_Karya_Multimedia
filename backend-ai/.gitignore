@@ -3,6 +3,10 @@ __pycache__/
 *.pyc
 .env
 instance/
-data/
+
+data/**
+!data/**/
+!data/**/.gitkeep
+
 saved_models/*
 !saved_models/.gitkeep

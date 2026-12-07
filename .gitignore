@@ -10,7 +10,9 @@ __pycache__/
 venv/
 env/
 .env_python/
-backend-ai/data/
+backend-ai/data/**
+!backend-ai/data/**/
+!backend-ai/data/**/.gitkeep
 backend-ai/saved_models/
 
 # Lingkungan Blockchain
